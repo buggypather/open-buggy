@@ -10,6 +10,7 @@ All of buggypather's open-source projects in one place. **Suggestions, issues an
 | [an-bash-snips](https://github.com/buggypather/an-bash-snips) | Ready-made Termux scripts for automating an Android phone: triggers (a text from someone, a missed call, battery low, home Wi-Fi, a time of day) and actions (open an app, start an email draft, speak, notify) that snap together. Safe to try: a dry-run switch, and nothing sends without asking. |
 | [an-automate-snips](https://github.com/buggypather/an-automate-snips) | The same ideas for the Automate app, written block by block: triggers, actions and whole flows to build by tapping. |
 | [fzbuild](https://github.com/buggypather/fzbuild) | Builds Android apps from their source code on your phone, in Termux: drop in a GitHub ZIP or link, run `fzbuild`, and install the APK. Builds every app in a folder at once, with the Termux fixes (aapt2, Java version, missing SDK parts) done for you. |
+| **Zuku** *(coming soon, repo private for now)* | A fork of Shizuku that lets apps use Android's system APIs with ADB or root rights, and works with apps that already support Shizuku. Starts on its own after a restart, keeps running with a watchdog, no ads and nothing collected. Not made by or affiliated with the Shizuku developers. |
 
 ## Libraries
 

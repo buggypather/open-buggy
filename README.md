@@ -58,7 +58,7 @@ Documentation packs for [DevDocs](https://github.com/buggypather/devdocs/tree/ma
 | Project | What it is |
 | --- | --- |
 | [lang-flashcards-english](https://github.com/buggypather/lang-flashcards-english) | Printable flashcards for the 1,500 most common English words, in 15 languages. |
-
+| [Tutorials](https://github.com/buggypather/Tuts). | Practical guides on databases, Termux, Android and Shizuku, written while learning and tested on real devices. Each guide is a page on the site. |
 ---
 
 Know of a project missing here, or a link that's broken? Open an issue or a pull request.

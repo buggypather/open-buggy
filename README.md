@@ -11,7 +11,7 @@ All of buggypather's open-source projects in one place. **Suggestions, issues an
 | [an-automate-snips](https://github.com/buggypather/an-automate-snips) | The same ideas for the Automate app, written block by block: triggers, actions and whole flows to build by tapping. |
 | [fzbuild](https://github.com/buggypather/fzbuild) | Builds Android apps from their source code on your phone, in Termux: drop in a GitHub ZIP or link, run `fzbuild`, and install the APK. Builds every app in a folder at once, with the Termux fixes (aapt2, Java version, missing SDK parts) done for you. |
 
-## Libraries
+## Typescript Libraries
 
 | Project | What it is |
 | --- | --- |

@@ -36,6 +36,7 @@ Install all three plugins from one place: [claude-plugins](https://github.com/bu
 | [save-me-dude](https://github.com/buggypather/save-me-dude) | A Claude Code plugin that saves every conversation, your requests and every command or file change Claude makes, to dated folders on your computer. |
 | [notify-me-dude](https://github.com/buggypather/notify-me-dude) | A Claude Code plugin that shows a desktop notification when Claude starts, needs permission, replies or finishes (Windows, Mac, Linux). |
 | [crash-me-dude](https://github.com/buggypather/crash-me-dude) | A Claude Code plugin that notes errors as they happen and makes redacted crash reports from Claude Code and its IDE extension, ready to save or send. |
+| [nested-code-vsc-acode](https://github.com/buggypather/nested-code-vsc-acode) | Colours deeply nested JSON by depth, with code-inside-code (like HTML in a TypeScript template string) planned next. One shared engine with two editors: a VS Code extension and a plugin for Acode on Android, both keeping the editor's normal syntax mode. |
 | [view-me-claude](https://github.com/buggypather/view-me-claude) | A light VS Code panel beside Claude Code: your phones (adb), running agents and builds, plan usage, servers your agents started, and sessions you can bring back. |
 
 ## DevDocs: documentation offline

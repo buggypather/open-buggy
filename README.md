@@ -33,9 +33,9 @@ Install all three plugins from one place: [claude-plugins](https://github.com/bu
 
 | Project | What it is |
 | --- | --- |
-| [save-me-claude](https://github.com/buggypather/save-me-claude) | A Claude Code plugin that saves every conversation, your requests and every command or file change Claude makes, to dated folders on your computer. |
-| [notify-me-claude](https://github.com/buggypather/notify-me-claude) | A Claude Code plugin that shows a desktop notification when Claude starts, needs permission, replies or finishes (Windows, Mac, Linux). |
-| [crash-me-claude](https://github.com/buggypather/crash-me-claude) | A Claude Code plugin that notes errors as they happen and makes redacted crash reports from Claude Code and its IDE extension, ready to save or send. |
+| [save-me-dude](https://github.com/buggypather/save-me-dude) | A Claude Code plugin that saves every conversation, your requests and every command or file change Claude makes, to dated folders on your computer. |
+| [notify-me-dude](https://github.com/buggypather/notify-me-dude) | A Claude Code plugin that shows a desktop notification when Claude starts, needs permission, replies or finishes (Windows, Mac, Linux). |
+| [crash-me-dude](https://github.com/buggypather/crash-me-dude) | A Claude Code plugin that notes errors as they happen and makes redacted crash reports from Claude Code and its IDE extension, ready to save or send. |
 | [view-me-claude](https://github.com/buggypather/view-me-claude) | A light VS Code panel beside Claude Code: your phones (adb), running agents and builds, plan usage, servers your agents started, and sessions you can bring back. |
 
 ## DevDocs: documentation offline

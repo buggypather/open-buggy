@@ -6,7 +6,6 @@ All of buggypather's open-source projects in one place. **Suggestions, issues an
 
 | Project | What it is |
 | --- | --- |
-|  |
 | [an-bash-snips](https://github.com/buggypather/an-bash-snips) | Ready-made Termux scripts for automating an Android phone: triggers (a text from someone, a missed call, battery low, home Wi-Fi, a time of day) and actions (open an app, start an email draft, speak, notify) that snap together. Safe to try: a dry-run switch, and nothing sends without asking. |
 | [an-automate-snips](https://github.com/buggypather/an-automate-snips) | The same ideas for the Automate app, written block by block: triggers, actions and whole flows to build by tapping. |
 | [fzbuild](https://github.com/buggypather/fzbuild) | Builds Android apps from their source code on your phone, in Termux: drop in a GitHub ZIP or link, run `fzbuild`, and install the APK. Builds every app in a folder at once, with the Termux fixes (aapt2, Java version, missing SDK parts) done for you. |
@@ -33,6 +32,7 @@ Install all three plugins from one place: [claude-plugins](https://github.com/bu
 
 | Project | What it is |
 | --- | --- |
+| [claude-plugins](https://github.com/buggypather/claude-plugins) | One marketplace for the three Claude Code plugins below: add it once, then install any of them. |
 | [save-me-dude](https://github.com/buggypather/save-me-dude) | A Claude Code plugin that saves every conversation, your requests and every command or file change Claude makes, to dated folders on your computer. |
 | [notify-me-dude](https://github.com/buggypather/notify-me-dude) | A Claude Code plugin that shows a desktop notification when Claude starts, needs permission, replies or finishes (Windows, Mac, Linux). |
 | [crash-me-dude](https://github.com/buggypather/crash-me-dude) | A Claude Code plugin that notes errors as they happen and makes redacted crash reports from Claude Code and its IDE extension, ready to save or send. |
